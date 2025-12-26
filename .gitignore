@@ -1,0 +1,28 @@
+# --- uv / Python Specifics ---
+# The virtual environment managed by uv
+.venv/
+
+# Lockfile - OPTIONAL to ignore, but HIGHLY RECOMMENDED to KEEP (do not ignore)
+# uv.lock 
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Environment & Secrets ---
+# Never push your API keys or secrets!
+.env
+.env.local
+.env.*.local
+
+# --- Build & Distribution ---
+dist/
+build/
+*.egg-info/
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
