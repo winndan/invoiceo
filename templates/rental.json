@@ -1,0 +1,43 @@
+{
+  "template_id": "rental_invoice",
+  "label": "Short-term Rental Invoice",
+  "document_type": "invoice",
+  "industry": "travel",
+
+  "metadata": {
+    "currency": "USD"
+  },
+
+  "fields": {
+    "host_name": {
+      "type": "string",
+      "required": true,
+      "label": "Host Name"
+    },
+    "guest_name": {
+      "type": "string",
+      "required": true,
+      "label": "Guest Name"
+    },
+    "property_name": {
+      "type": "string",
+      "required": true
+    },
+    "stay_dates": {
+      "type": "string",
+      "required": true
+    },
+    "invoice_number": {
+      "type": "string",
+      "required": true
+    },
+    "amount": {
+      "type": "number",
+      "required": true
+    }
+  },
+
+  "ai_hints": {
+    "auto_fill": ["invoice_number"]
+  }
+}

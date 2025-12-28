@@ -1,0 +1,56 @@
+{
+  "template_id": "freelancer_invoice",
+  "label": "Freelancer Invoice",
+  "document_type": "invoice",
+  "industry": "freelance",
+
+  "metadata": {
+    "currency": "USD"
+  },
+
+  "fields": {
+    "business_name": {
+      "type": "string",
+      "required": true,
+      "label": "Business Name"
+    },
+    "client_name": {
+      "type": "string",
+      "required": true,
+      "label": "Client Name"
+    },
+    "invoice_number": {
+      "type": "string",
+      "required": true,
+      "label": "Invoice Number"
+    },
+    "date": {
+      "type": "date",
+      "required": true,
+      "label": "Invoice Date"
+    },
+    "line_items": {
+      "type": "array",
+      "required": true,
+      "label": "Line Items",
+      "items": {
+        "description": { "type": "string" },
+        "quantity": { "type": "number" },
+        "unit_price": { "type": "number" }
+      }
+    },
+    "subtotal": {
+      "type": "number",
+      "required": true
+    },
+    "total": {
+      "type": "number",
+      "required": true
+    }
+  },
+
+  "ai_hints": {
+    "auto_fill": ["invoice_number", "date"],
+    "auto_calculate": ["subtotal", "total"]
+  }
+}
